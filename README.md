@@ -14,6 +14,12 @@ flutter pub get
 flutter run
 ```
 
+## Android APK
+
+Pushing to `main` or manually running the **Build Android APK** workflow builds a
+release APK. Download `BlazingHosting-Android-APK` from the workflow run's
+Artifacts section.
+
 ## Current scope
 
 The app currently uses in-memory demo data. Start/stop actions and server
